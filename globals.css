@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #f7f2e8;
+  --color-ivory-dark: #efe6d4;
+  --color-brand: #247c69;
+  --color-brand-dark: #1a5c4e;
+  --color-brand-light: #e3efe9;
+  --color-sun: #f2c94c;
+  --color-sun-soft: #fdf3d7;
+  --color-coral: #e98269;
+  --color-coral-soft: #fbe6e0;
+  --color-ink: #2d3a35;
+  --font-arabic: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-arabic);
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    transition-duration: 0.001s !important;
+  }
+}
+
+/* مؤشرات تركيز واضحة لدعم لوحة المفاتيح */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--color-sun);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.card-pop {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card-pop:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(36, 124, 105, 0.15);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.45s ease-out both;
+}
+
+@keyframes pop-in {
+  0% {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.pop-in {
+  animation: pop-in 0.3s ease-out both;
+}
+
+@keyframes marquee-rtl {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -80px 0;
+  }
+}
+.road-stripes {
+  background-image: repeating-linear-gradient(
+    to left,
+    #f2c94c 0 40px,
+    transparent 40px 80px
+  );
+  background-size: 80px 100%;
+  animation: marquee-rtl 3s linear infinite;
+}
+
+@keyframes gentle-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.gentle-bounce {
+  animation: gentle-bounce 2.5s ease-in-out infinite;
+}
