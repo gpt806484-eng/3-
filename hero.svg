@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dceef7"/><stop offset="1" stop-color="#f7f2e8"/></linearGradient></defs>
+<rect width="640" height="480" fill="url(#sky)"/><circle cx="520" cy="75" r="38" fill="#f2c94c"/>
+<path d="M0 270 L640 270 L640 480 L0 480Z" fill="#7a8a86"/><path d="M0 350H640" stroke="#fff" stroke-width="7" stroke-dasharray="48 30"/>
+<path d="M60 270V160H170V270M470 270V140H590V270" fill="#d8c6a7" stroke="#9b8568" stroke-width="5"/>
+<path d="M250 270V215H390V270" fill="#247c69"/><rect x="300" y="225" width="42" height="45" fill="#f2c94c"/>
+<path d="M260 340h120l-18 60H278z" fill="#fff" opacity=".95"/><path d="M280 350h80m-72 15h64m-56 15h48" stroke="#247c69" stroke-width="8"/>
+<g><circle cx="205" cy="300" r="19" fill="#b9784b"/><path d="M181 326q24-22 48 0v72h-48z" fill="#e98269"/><path d="M190 398l-8 35m28-35 8 35" stroke="#2d3a35" stroke-width="10" stroke-linecap="round"/><path d="M182 340l-25 34m68-34 20 30" stroke="#b9784b" stroke-width="9" stroke-linecap="round"/><rect x="184" y="327" width="42" height="49" rx="8" fill="#247c69" opacity=".85"/></g>
+<g><circle cx="430" cy="302" r="18" fill="#8b5e3c"/><path d="M407 326q23-20 46 0v70h-46z" fill="#247c69"/><path d="M416 396l-8 36m27-36 8 36" stroke="#2d3a35" stroke-width="10" stroke-linecap="round"/><path d="M409 340l-20 32m65-32 20 30" stroke="#8b5e3c" stroke-width="9" stroke-linecap="round"/><rect x="411" y="328" width="38" height="47" rx="7" fill="#f2c94c"/></g>
+<g transform="translate(535 180)"><rect x="-5" y="0" width="10" height="100" fill="#47534f"/><rect x="-25" y="-5" width="50" height="92" rx="12" fill="#2d3a35"/><circle cy="15" r="9" fill="#e98269"/><circle cy="42" r="9" fill="#f2c94c"/><circle cy="69" r="9" fill="#55b78e"/></g>
+<text x="320" y="455" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#fff">نتعلّم، ننتبه، ونصل بأمان</text></svg>
